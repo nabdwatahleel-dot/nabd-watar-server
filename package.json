@@ -1,0 +1,19 @@
+{
+  "name": "nabd-watar-push-server",
+  "version": "1.0.0",
+  "description": "خادم إشعارات Push حقيقي لتطبيق نبض وطقس - يفحص الطقس والزلازل دوريًا ويرسل تنبيهات موثوقة حتى لو كان التطبيق مغلقًا تمامًا",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "node-cron": "^4.6.0",
+    "web-push": "^3.6.7"
+  }
+}
